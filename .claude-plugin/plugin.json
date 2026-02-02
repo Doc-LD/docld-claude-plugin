@@ -1,0 +1,9 @@
+{
+  "name": "docld",
+  "description": "Use DocLD: document intelligence for parsing, extraction, chat, knowledge bases, and workflows. Get API guidance and docs when building with DocLD.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DocLD"
+  },
+  "keywords": ["docld", "document-intelligence", "parsing", "extraction", "rag", "api"]
+}
